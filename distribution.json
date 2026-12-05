@@ -1,5 +1,5 @@
 {
-  "version": "1.1.27",
+  "version": "1.1.28",
   "discord": {
     "clientId": "1566335017280471060",
     "smallImageKey": "https://raw.githubusercontent.com/Daehyun10/avalon-mods/main/branding/src/main/resources/assets/avalonbranding/window-icon.jpg",
@@ -11,7 +11,7 @@
       "name": "AVALON",
       "description": "AVALON client for Minecraft 1.20.1 and Forge 47.4.28.",
       "icon": null,
-      "version": "1.1.27",
+      "version": "1.1.28",
       "address": "localhost:25565",
       "minecraftVersion": "1.20.1",
       "mainServer": true,
@@ -484,7 +484,7 @@
           }
         },
         {
-          "id": "com.enhance.mod:enhancemod:1.0.31-1.20.1@jar",
+          "id": "com.enhance.mod:enhancemod:1.0.32-1.20.1@jar",
           "name": "Enhance System",
           "type": "ForgeMod",
           "required": {
@@ -492,9 +492,9 @@
             "def": true
           },
           "artifact": {
-            "size": 37240794,
-            "MD5": "62ee36aa4b962ba1484c33d0d2f6fb51",
-            "url": "https://raw.githubusercontent.com/Daehyun10/avalon-mods/main/servers/AVALON-Development-1.20.1/forgemods/optionalon/enhancemod-1.0.31-1.20.1.jar"
+            "size": 37250049,
+            "MD5": "da028102ae1496eb1326f80668bdf5a9",
+            "url": "https://raw.githubusercontent.com/Daehyun10/avalon-mods/main/servers/AVALON-Development-1.20.1/forgemods/optionalon/enhancemod-1.0.32-1.20.1.jar"
           }
         }
       ]
