@@ -484,7 +484,7 @@
           }
         },
         {
-          "id": "com.enhance.mod:enhancemod:1.0.43-1.20.1@jar",
+          "id": "com.enhance.mod:enhancemod:1.0.44-1.20.1@jar",
           "name": "Enhance System",
           "type": "ForgeMod",
           "required": {
@@ -492,9 +492,9 @@
             "def": true
           },
           "artifact": {
-            "size": 39310254,
-            "MD5": "2c382dbdddc8c98ca0fea8c65c4b4708",
-            "url": "https://raw.githubusercontent.com/Daehyun10/avalon-mods/main/servers/AVALON-Development-1.20.1/forgemods/optionalon/enhancemod-1.0.43-1.20.1.jar"
+            "size": 39312629,
+            "MD5": "56045d4285d71864cfffe3043b042649",
+            "url": "https://raw.githubusercontent.com/Daehyun10/avalon-mods/main/servers/AVALON-Development-1.20.1/forgemods/optionalon/enhancemod-1.0.44-1.20.1.jar"
           }
         }
       ]
